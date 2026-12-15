@@ -1,0 +1,149 @@
+{
+  "name": "Frostel",
+  "description": "Frostel: moonlit lake blues, frosted-glass surfaces and cherry-blossom atmosphere. Set the supplied wallpaper in Revenge Background settings for the full look.",
+  "authors": [
+    {
+      "name": "Frostel"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#F5F8FF"
+    ],
+    "HEADER_SECONDARY": [
+      "#D7E3F5"
+    ],
+    "TEXT_NORMAL": [
+      "#EAF2FF"
+    ],
+    "TEXT_MUTED": [
+      "#B5C6DE"
+    ],
+    "TEXT_LINK": [
+      "#A8D8FF"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#C7DFFF"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#FFFFFF"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#FFFFFF"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#7188A8"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#34435C"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#293A55"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#253650"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#1E2D45"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#789CC5"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#263954"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#34435C"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#293A55"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#263954"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#A8C9EF30"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#C8E0FF20"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#A8C9EF35"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#A8C9EF42"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#D9E9FF28"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#D9E9FF20"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#DCEBFF"
+    ],
+    "CHANNEL_ICON": [
+      "#B9D0EF"
+    ],
+    "CHAT_BACKGROUND": [
+      "#263750"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#B8D5F080"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "#FFFFFF00"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#B8D5F0"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "#34435C"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#DCEBFF20"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#DCEBFF18"
+    ],
+    "BORDER_FAINT": [
+      "#DCEBFF30"
+    ],
+    "BORDER_STRONG": [
+      "#DCEBFF55"
+    ],
+    "TEXT_DANGER": [
+      "#FF9DAE"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#607895"
+    ],
+    "SPOILER_REVEALED_BACKGROUND": [
+      "#789CC5"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#F5F8FF",
+    "PRIMARY_200": "#DCEBFF",
+    "PRIMARY_300": "#B8D5F0",
+    "PRIMARY_360": "#9FC7EE",
+    "PRIMARY_400": "#789CC5",
+    "PRIMARY_500": "#547DAA",
+    "PRIMARY_600": "#34435C",
+    "PRIMARY_630": "#2F405B",
+    "PRIMARY_660": "#293A55",
+    "PRIMARY_700": "#253650",
+    "PRIMARY_800": "#1E2D45",
+    "BRAND_260": "#C4E2FF",
+    "BRAND_360": "#A8D8FF",
+    "BRAND_500": "#83BCEB",
+    "BRAND_560": "#6DA8DC",
+    "BRAND_600": "#547DAA",
+    "WHITE_500": "#F5F8FF",
+    "BLACK": "#1E2D45",
+    "GREEN_360": "#8CCFB8",
+    "YELLOW_300": "#F0D9A0",
+    "RED_400": "#F09BAA"
+  }
+}
